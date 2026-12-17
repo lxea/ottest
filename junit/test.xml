@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite assertions="0" errors="0" failures="0" file="junit.tftest.hcl" name="junit.tftest.hcl" skipped="0" tests="1" time="0.002777008" timestamp="2026-12-17T10:30:22.40766428Z">
-    <testcase assertions="0" file="junit.tftest.hcl" line="1" name="smoke" time="0.002777008"></testcase>
+  <testsuite assertions="1" errors="0" failures="1" file="junit.tftest.hcl" name="junit.tftest.hcl" skipped="0" tests="2" time="0.012485883" timestamp="2026-12-17T10:42:22.248094778Z">
+    <testcase assertions="0" file="junit.tftest.hcl" line="1" name="smoke" time="0.002713714"></testcase>
+    <testcase assertions="1" file="junit.tftest.hcl" line="5" name="smoke2" time="0.009772169">
+      <failure message="Test assertion failed"></failure>
+    </testcase>
   </testsuite>
 </testsuites>
