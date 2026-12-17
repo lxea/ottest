@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite assertions="0" errors="0" failures="0" file="junit.tftest.hcl" name="junit.tftest.hcl" skipped="0" tests="1" time="0.002777008" timestamp="2026-12-17T10:30:22.40766428Z">
+    <testcase assertions="0" file="junit.tftest.hcl" line="1" name="smoke" time="0.002777008"></testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,13 @@
+stages:
+  - test
+
+junit_report:
+  stage: test
+  script:
+    - test -f junit/test.xml
+  artifacts:
+    when: always
+    paths:
+      - junit/test.xml
+    reports:
+      junit: junit/test.xml
