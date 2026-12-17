@@ -13,10 +13,11 @@ jobs:
       - name: List files in the repository
         run: |
           ls ${{ github.workspace }}
-      - name: Publish Test Results
-        uses: EnricoMi/publish-unit-test-result-action@v2
-        if: (!cancelled())
+      - name: Test Report
+        uses: dorny/test-reporter@v3
+        if: ${{ !cancelled() }}       # run this step even if previous step failed
         with:
-          files: |
-            junit/test.xml
+          name: JEST Tests            # Name of the check run which will be created
+          path: junit/test.xml    # Path to test results
+          reporter: jest-junit 
 
